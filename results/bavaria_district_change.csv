@@ -1,0 +1,8 @@
+NUTS_ID,NUTS_NAME,heat_days_change_count,heat_days_change_median,dry_spell_change_count,dry_spell_change_median
+DE24,Oberfranken,8,5.550000,8,3.300000
+DE27,Schwaben,6,4.850000,6,2.600000
+DE25,Mittelfranken,5,7.300000,5,3.900000
+DE26,Unterfranken,8,7.300000,8,2.950000
+DE21,Oberbayern,14,5.200000,14,1.450000
+DE22,Niederbayern,8,7.400000,6,1.400000
+DE23,Oberpfalz,7,7.800000,6,1.900000

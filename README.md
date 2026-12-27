@@ -29,7 +29,17 @@ The same pipeline now runs on **68 long-record DWD stations across Bavaria**. A 
 - **The heat and drought hotspots are mostly different places.** Only Kitzingen is in both top 10s.
 - **Freising is in the lower half for the heat rise (rank 37 of 57) and in the upper third for drought (rank 14 of 54).**
 
-Full numbers: `results/bavaria_change.csv` (one row per station, with coordinates). A QGIS map of these changes comes in v1.0.
+Full numbers: `results/bavaria_change.csv` (one row per station, with coordinates).
+
+### Where heat and drought rose together (new in v0.4)
+
+![Map of Bavarian weather stations by strong rise in June heat, spring drought, both or neither](results/bavaria_wheat_risk_map.png)
+
+Five of the 54 stations with both values are in the top third for June heat and for spring drought: Kitzingen, Möhrendorf-Kleinseebach, Nürnberg-Netzstall, Tirschenreuth-Lodermühl and Eichstätt-Landershofen. By district, the median rise in June heat days was largest in Oberpfalz (+7.8), and the median rise in the longest dry spell was largest in Mittelfranken (+3.9 days). Full table: `results/bavaria_district_change.csv`.
+
+"Strong" is a ranking inside Bavaria, not a damage threshold for wheat. The points are not interpolated, because 54 stations are too few to map the valleys and hills between them. The Zugspitze station falls just outside the simplified district outline, so it is on the map but not in the district medians.
+
+To open the map, run `python src/make_map_layers.py`, then open `map/bavaria_wheat_risk.qgz` in QGIS (made with 3.44). District boundaries: © EuroGeographics for the administrative boundaries (Eurostat GISCO, NUTS 2024, non-commercial use), downloaded by the script and not stored here.
 
 ## Data
 
@@ -74,7 +84,7 @@ python src/bavaria.py
 python src/bavaria_indicators.py
 ```
 
-The results appear in `results/`. Run `pytest` to check the indicator functions (7 tests).
+The results appear in `results/`. Run `pytest` to check the indicator and map functions (10 tests).
 
 ## Done when
 
@@ -85,8 +95,9 @@ The results appear in `results/`. Run `pytest` to check the indicator functions 
 - [x] Code reproducible: anyone can run it from requirements.txt
 
 - [x] Same analysis for 68 stations across Bavaria (v0.2)
+- [x] QGIS map of where heat and drought rose together (v0.4)
 
-**What comes next (v1.0):** map the Bavarian changes in QGIS, and turn the analysis into a command-line tool any station can be run through.
+**What comes next (v1.0):** turn the analysis into a command-line tool any station can be run through.
 
 ## Licence
 
