@@ -19,6 +19,18 @@ Between 1991–2000 and 2016–2025, the winter wheat season at Weihenstephan be
 
 Full numbers: `results/decade_comparison.csv` and `results/season_indicators.csv`.
 
+## Run it for any station (new in v1.0)
+
+One command runs the whole analysis for any DWD station with daily records, so a farmer or adviser elsewhere can get the same answer for their own area:
+
+```bash
+python src/toolkit.py --station 5404
+```
+
+It downloads the station's record (or reuses it if already downloaded), works out the four indicators for every season from 1991 to 2025, prints the decade comparison and saves the tables to `results/stations/<id>/`. Change the seasons with `--first` and `--last`, and see all options with `python src/toolkit.py --help`. Station IDs are in the [DWD station list](https://opendata.dwd.de/climate_environment/CDC/observations_germany/climate/daily/kl/historical/KL_Tageswerte_Beschreibung_Stationen.txt); the leading zeros can be left out.
+
+Example, Nürnberg (station 03668): June heat days rose from 8.8 to 16.1 per season between 1991–2000 and 2016–2025, and growing degree days by 12%.
+
 ## Bavaria-wide (new in v0.2)
 
 The same pipeline now runs on **68 long-record DWD stations across Bavaria**. A station gets a change value for an indicator only if it has at least 7 seasons with a value in each decade, which gives 54 to 57 stations per indicator.
@@ -56,6 +68,7 @@ To open the map, run `python src/make_map_layers.py`, then open `map/bavaria_whe
 4. Leave a season out of an indicator if any day in its window is missing, so a gap never looks like "no frost" or "no rain".
 5. Plot every season with a 10-season rolling mean, and compare the averages of 1991–2000 and 2016–2025 (`src/analyse.py`).
 6. For Bavaria: list the long-record stations (`src/stations.py`), download and gap-check each one (`src/bavaria.py`), then run steps 2 to 5 on every station and keep an indicator's change only where both decades have at least 7 seasons (`src/bavaria_indicators.py`). Downloads retry automatically when the DWD server drops the connection.
+7. Wrap steps 1 to 5 in a command-line tool that takes any station ID (`src/toolkit.py`).
 
 ## Limitations
 
@@ -84,7 +97,7 @@ python src/bavaria.py
 python src/bavaria_indicators.py
 ```
 
-The results appear in `results/`. Run `pytest` to check the indicator and map functions (10 tests).
+The results appear in `results/`. Run `python -m pytest` to check the indicator, map and command-line functions (14 tests).
 
 ## Done when
 
@@ -96,8 +109,9 @@ The results appear in `results/`. Run `pytest` to check the indicator and map fu
 
 - [x] Same analysis for 68 stations across Bavaria (v0.2)
 - [x] QGIS map of where heat and drought rose together (v0.4)
+- [x] Command-line tool that runs the analysis for any DWD station (v1.0)
 
-**What comes next (v1.0):** turn the analysis into a command-line tool any station can be run through.
+**Status:** finished. v1.0 is the complete version of this project.
 
 ## Licence
 
