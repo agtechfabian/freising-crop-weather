@@ -8,7 +8,7 @@
 
 ## Summary
 
-Between 1991–2000 and 2016–2025, the growing season for winter wheat at Weihenstephan became about **16% warmer**, and heat and drought stress rose clearly.
+Between 1991–2000 and 2016–2025, the growing season for winter wheat at Weihenstephan accumulated about **16% more warmth** (growing degree days), and heat and drought stress rose clearly.
 
 - **Heat:** June days above 25 °C went from 7.1 to 12.5 per season (+76%), about five more stressful days around flowering.
 - **Drought:** The longest dry spell between April and June grew by about four days, moving from 11.7 to 15.9 days.

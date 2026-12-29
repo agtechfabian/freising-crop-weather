@@ -8,7 +8,7 @@
 
 ![Four winter wheat weather indicators per season, 1990 to 2025, with a 10-season mean](results/indicators_over_time.png)
 
-Between 1991–2000 and 2016–2025, the winter wheat season at Weihenstephan became about 16% warmer, June days above 25 °C rose from 7.1 to 12.5 per season (+76%), and the longest April to June dry spell grew from 11.7 to 15.9 days. Late frost days did not fall (2.3 vs 2.9, driven mostly by the cold April of 2021), and because the crop now reaches its frost-sensitive stages earlier, each spring frost may do more harm.
+Between 1991–2000 and 2016–2025, the winter wheat season at Weihenstephan accumulated about 16% more warmth (growing degree days, 2287 to 2649 °C days), June days above 25 °C rose from 7.1 to 12.5 per season (+76%), and the longest April to June dry spell grew from 11.7 to 15.9 days. Late frost days did not fall (2.3 vs 2.9, driven mostly by the cold April of 2021), and because the crop now reaches its frost-sensitive stages earlier, each spring frost may do more harm.
 
 | Indicator (season average)                | 1991–2000 | 2016–2025 | Change                               |
 | :---------------------------------------- | :-------: | :-------: | :----------------------------------- |
