@@ -222,3 +222,6 @@ data/raw/*
 data/processed/*
 !data/raw/.gitkeep
 !data/processed/.gitkeep
+# Local editor settings and per-station tool output
+.vscode/
+results/stations/
